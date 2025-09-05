@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tu Prepaga — Compará y afiliate online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Tu Prepaga</h1>
+    <p>Compará prepagas y afiliate en minutos</p>
+  </header>
+
+  <main>
+    <section id="formulario">
+      <h2>Obtené tu cotización</h2>
+      <form id="form-cotizar">
+        <input type="text" name="nombre" placeholder="Nombre y apellido" required />
+        <input type="tel" name="telefono" placeholder="Teléfono" required />
+        <input type="email" name="email" placeholder="Email" />
+        <input type="number" name="edad" placeholder="Edad" min="0" />
+        <select name="zona" required>
+          <option value="" disabled selected>Zona</option>
+          <option>CABA</option>
+          <option>GBA</option>
+          <option>Interior</option>
+        </select>
+        <select name="tipo" required>
+          <option value="" disabled selected>Tipo de plan</option>
+          <option>Individual</option>
+          <option>Familiar</option>
+          <option>Con recibo de sueldo</option>
+          <option>Particular</option>
+        </select>
+        <textarea name="nota" rows="3" placeholder="Contanos qué necesitás"></textarea>
+        <button type="submit">Solicitar cotización</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
